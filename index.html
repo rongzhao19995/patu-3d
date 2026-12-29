@@ -779,7 +779,7 @@ kbd{font:900 12px Nunito;background:#673c2530;border-radius:5px;width:20px;paddi
   box-shadow: inset 0 -2px 2px #d3763d40;
 }
 .dock[data-menu='tricks'] button {
-  width: clamp(72px, 11.7vh, 110px);
+  width: clamp(69px, min(9.8vh, 9vw), 99px);
 }
 .dock[data-menu='tricks'] [data-action='back'] {
   background: #f2dcc0a3;
@@ -790,7 +790,8 @@ kbd{font:900 12px Nunito;background:#673c2530;border-radius:5px;width:20px;paddi
     font-size: clamp(11px, 1.55vw, 13px);
   }
   .dock[data-menu='tricks'] button {
-    width: min(12vw, 79px);
+    width: min(8.8vw, 73px);
+    font-size: clamp(11px, 1.64vw, 14px);
   }
   aside {
     right: 12px;
@@ -813,7 +814,8 @@ kbd{font:900 12px Nunito;background:#673c2530;border-radius:5px;width:20px;paddi
     padding-inline: 5px;
   }
   .dock[data-menu='tricks'] button {
-    width: min(22vw, 88px);
+    width: min(15.15vw, 72px);
+    font-size: clamp(10px, 3.15vw, 13px);
   }
   html[lang='th'] .dock[data-menu='home'] button {
     font-size: clamp(10px, 3vw, 13px);
@@ -825,7 +827,7 @@ kbd{font:900 12px Nunito;background:#673c2530;border-radius:5px;width:20px;paddi
     font-size: clamp(9px, 1.65vw, 11px);
   }
   .dock[data-menu='tricks'] button {
-    width: min(12.2vw, 72px);
+    width: min(8.7vw, 64px);
   }
   aside {
     right: max(8px, env(safe-area-inset-right));
@@ -897,6 +899,21 @@ kbd{font:900 12px Nunito;background:#673c2530;border-radius:5px;width:20px;paddi
   border-radius: 50%;
 }
 
+@media (min-aspect-ratio: 11/10) {
+  body[data-mode='knead'] #caption {
+    position: absolute;
+    bottom: calc(100dvh - 86px - max(15px, 10px + env(safe-area-inset-bottom)) - env(safe-area-inset-top));
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+  }
+}
+@media (max-height: 505px) and (orientation: landscape) {
+  body[data-mode='knead'] #caption {
+    opacity: 0;
+  }
+}
+
 #page > img{object-fit:contain;object-position:center}#loading{background:#976548 radial-gradient(ellipse at center,#db9b6e,transparent);}.load-pic{border-radius:50%;margin:0 auto 1rem;width:min(38vw,26vh,220px);aspect-ratio:1;object-fit:cover;border:5px solid #fff1dc;box-shadow:0 8px 20px #54301e40}</style>
 </head>
 <body>
@@ -955,6 +972,6 @@ kbd{font:900 12px Nunito;background:#673c2530;border-radius:5px;width:20px;paddi
     </div>
   </article>
 </dialog>
-<script src="./game.js?v=6750574a07" defer></script>
+<script src="./game.js?v=3416991448" defer></script>
 </body>
 </html>
