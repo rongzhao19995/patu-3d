@@ -1,3 +1,15 @@
+Patu • Model and motion references
+
+Facial depth guide adapted from Mint, Scottish Fold Cat (CC0 1.0)
+https://mint.gg/free-3d-models/scottish-fold-cat
+Eyelid landmarks measured on Blender's Rigify Animals / Cat metarig
+https://github.com/blender/blender/blob/main/scripts/addons_core/rigify/metarigs/Animals/cat.py
+Timing references for eyelid motion
+Humphrey et al., The role of cat eye narrowing movements in cat–human communication (2020), supplementary video 3
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7536207/
+Catblinking-tokyo-area-2018-4-9.webm on Wikimedia Commons
+https://commons.wikimedia.org/wiki/File:Catblinking-tokyo-area-2018-4-9.webm
+
 The MIT License
 
 Copyright © 2010-2025 three.js authors
