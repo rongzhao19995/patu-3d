@@ -771,6 +771,131 @@ kbd{font:900 12px Nunito;background:#673c2530;border-radius:5px;width:20px;paddi
 @media(max-height:690px) and (orientation:portrait) {
  body[data-mode="paws"] :is(#stick,aside) {transform:translateY(5vh)}
 }
+.dock[data-menu='home'] button {
+  width: clamp(62px, min(8.65vh, 7.6vw), 86px);
+}
+.dock [data-action='tricks'] {
+  background: linear-gradient(145deg, #fff4b9, #ffd798);
+  box-shadow: inset 0 -2px 2px #d3763d40;
+}
+.dock[data-menu='tricks'] button {
+  width: clamp(72px, 11.7vh, 110px);
+}
+.dock[data-menu='tricks'] [data-action='back'] {
+  background: #f2dcc0a3;
+}
+@media (max-width: 900px) and (min-width: 615px) {
+  .dock[data-menu='home'] button {
+    width: min(7.5vw, 61px);
+    font-size: clamp(11px, 1.55vw, 13px);
+  }
+  .dock[data-menu='tricks'] button {
+    width: min(12vw, 79px);
+  }
+  aside {
+    right: 12px;
+  }
+  aside button {
+    padding: 6px 9px;
+    font-size: 12px;
+    gap: 5px;
+  }
+  aside kbd {
+    display: none;
+  }
+}
+@media (max-width: 614px) {
+  .dock[data-menu='home'] button {
+    width: min(13.2vw, 68px);
+    font-size: clamp(10px, 3.12vw, 13px);
+  }
+  .dock[data-menu='home'] {
+    padding-inline: 5px;
+  }
+  .dock[data-menu='tricks'] button {
+    width: min(22vw, 88px);
+  }
+  html[lang='th'] .dock[data-menu='home'] button {
+    font-size: clamp(10px, 3vw, 13px);
+  }
+}
+@media (max-height: 545px) and (orientation: landscape) {
+  .dock[data-menu='home'] button {
+    width: min(7.24vw, 53px);
+    font-size: clamp(9px, 1.65vw, 11px);
+  }
+  .dock[data-menu='tricks'] button {
+    width: min(12.2vw, 72px);
+  }
+  aside {
+    right: max(8px, env(safe-area-inset-right));
+  }
+  aside button {
+    font-size: clamp(10px, 1.65vw, 12px);
+    padding: 4px 6px;
+    gap: 4px;
+  }
+  #stick {
+    left: max(10px, env(safe-area-inset-left));
+  }
+}
+@media (max-height: 545px) and (orientation: landscape) and (max-width: 640px) {
+  aside button svg {
+    display: none;
+  }
+  #stick {
+    width: 62px;
+    height: 62px;
+  }
+}
+@media (max-width: 614px) and (orientation: portrait) {
+  body:is([data-mode='flip'], [data-mode='jump']) #caption {
+    bottom: calc(
+      100dvh - 112px - max(15px, 8px + env(safe-area-inset-bottom)) - env(safe-area-inset-top)
+    );
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .dock[data-menu='tricks'] svg {
+    animation: trick-in 0.23s ease-out;
+  }
+}
+@keyframes trick-in {
+  from {
+    opacity: 0.3;
+    transform: translateY(3px) scale(0.84);
+  }
+}
+
+@media (max-width: 614px) and (orientation: portrait) {
+  body:is([data-mode='flip'], [data-mode='jump'], [data-mode='stretch']) :is(#stick, aside) {
+    transform: translateY(8vh);
+    opacity: 0.45;
+  }
+  body:is([data-mode='flip'], [data-mode='jump'], [data-mode='stretch']) :is(#stick, aside):active {
+    opacity: 1;
+  }
+}
+@media (max-width: 614px) and (orientation: portrait) and (max-height: 690px) {
+  body:is([data-mode='flip'], [data-mode='jump'], [data-mode='stretch']) :is(#stick, aside) {
+    transform: translateY(5vh);
+  }
+}
+
+.dock button.queued {
+  position: relative;
+}
+.dock button.queued::after {
+  content: '';
+  position: absolute;
+  top: 5px;
+  right: 6px;
+  width: 8px;
+  height: 8px;
+  background: #e6675f;
+  border: 1.5px solid #fff8e5;
+  border-radius: 50%;
+}
 
 #page > img{object-fit:contain;object-position:center}#loading{background:#976548 radial-gradient(ellipse at center,#db9b6e,transparent);}.load-pic{border-radius:50%;margin:0 auto 1rem;width:min(38vw,26vh,220px);aspect-ratio:1;object-fit:cover;border:5px solid #fff1dc;box-shadow:0 8px 20px #54301e40}</style>
 </head>
@@ -830,6 +955,6 @@ kbd{font:900 12px Nunito;background:#673c2530;border-radius:5px;width:20px;paddi
     </div>
   </article>
 </dialog>
-<script src="./game.js" defer></script>
+<script src="./game.js?v=tricks1" defer></script>
 </body>
 </html>
