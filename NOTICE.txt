@@ -1,8 +1,10 @@
 Patu • Model and motion references
 
-Facial depth guide adapted from Mint, Scottish Fold Cat (CC0 1.0)
+Mesh, skin, texture, 24-joint skeleton and original motion clips by Mint, Scottish Fold Cat (CC0 1.0)
 https://mint.gg/free-3d-models/scottish-fold-cat
-Eyelid landmarks measured on Blender's Rigify Animals / Cat metarig
+https://mint.gg/animated-3d-animals
+Patu's coat, pads, eyes, eyelids, ear controls and custom gestures are adaptations.
+The eye contour follows the original texture. Additional anatomical reference from Blender Rigify
 https://github.com/blender/blender/blob/main/scripts/addons_core/rigify/metarigs/Animals/cat.py
 Timing references for eyelid motion
 Humphrey et al., The role of cat eye narrowing movements in cat–human communication (2020), supplementary video 3
